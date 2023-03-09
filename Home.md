@@ -8,7 +8,7 @@
 ## 3. 게시글 리스트
 ![board_list](https://user-images.githubusercontent.com/96399461/223913259-33489bf6-f4f5-4420-b7db-b0257cbd1a03.jpg)
 
-## 4.
+## 4. 게시글 디테일 페이지
 ```java script
  if (user_id === user){
      $('#buttons').append(button_template)
@@ -21,7 +21,7 @@
 ## 5. 게시글 수정
 ![modify](https://user-images.githubusercontent.com/96399461/223913411-fa207f52-b245-471a-b6ca-59b790775c4d.jpg)
 
-## 6. 게시글 삭
+## 6. 게시글 삭제
 ![delete](https://user-images.githubusercontent.com/96399461/223913430-1abc2f9d-1222-46f3-b17d-0cfb24f362f5.jpg)
 제
 
