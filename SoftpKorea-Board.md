@@ -23,5 +23,5 @@
 
 ## 6. 게시글 삭제
 ![delete](https://user-images.githubusercontent.com/96399461/223913430-1abc2f9d-1222-46f3-b17d-0cfb24f362f5.jpg)
-제
+
 
